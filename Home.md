@@ -48,3 +48,9 @@ Spring Boot, React, MongoDB, and Heroku were all-new technologies that were chos
 * A big challenge I came across during the development of the application included React, seeing that I am new to react and still have a lot to learn with this framework. 
 * Another challenge was initially deploying the application to AWS and running into build issues but to meet the deadline the application was deployed to Heroku using a pipeline with success.
 * Some of the popular resources used during development included stack overflow, YouTube, and mainly articles found on google along with documentation that was provided by the technologies.
+
+## Current Issues within the application:
+* The application was initially supposed to be deployed to AWS.
+* CSS design issues for certain pages such as responsive pages
+* I planned on implementing a feature for editing an event but failed to get it working before the deadline.
+* Components on the React application could have been better created for reusability
