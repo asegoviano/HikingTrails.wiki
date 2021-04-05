@@ -38,11 +38,15 @@ The application is deployed to Heroku using a pipeline that auto deploys both ap
 Spring Boot, React, MongoDB, and Heroku were all-new technologies that were chosen to be implemented into the application. These technologies were chosen because I wanted to challenge myself by having to learn them on my own and develop a project myself with what I have taught myself. React was specifically chosen for the fact that is a popular technology used by many companies in today’s industry. Having prior experience in Spring made Spring Boot easier and faster to learn and develop the back-end along with implementing MongoDB as the chosen database. Deploying an application for the first time to Heroku was such a great experience seeing as there were no issues encountered when deploying both applications and creating their pipelines. 
 
 ## Daigrams
-![]( https://user-images.githubusercontent.com/37810476/113539719-4a0c8e00-9593-11eb-85a5-371977dac09a.PNG)
-![]( https://user-images.githubusercontent.com/37810476/113539855-91931a00-9593-11eb-9467-7adefb2df3fa.PNG)
-![]( https://user-images.githubusercontent.com/37810476/113535070-45da7380-9587-11eb-84ea-ec2f9bfc05fe.png)
-![]( https://user-images.githubusercontent.com/37810476/113535072-47a43700-9587-11eb-8e74-7b4d1c7c782a.png)
-![]( https://user-images.githubusercontent.com/37810476/113535080-496dfa80-9587-11eb-92b0-1369df92139e.png)
+![5 ExplorePage](https://user-images.githubusercontent.com/37810476/113539959-d61eb580-9593-11eb-8e20-742e12da6a32.PNG)
+![4 ProfileEvents](https://user-images.githubusercontent.com/37810476/113539971-e171e100-9593-11eb-9de4-f1161fc6c105.PNG)
+### The wireframes displayed above are an example of how the design of the application came to be.
+
+![logicalDiagram - Copy](https://user-images.githubusercontent.com/37810476/113539926-c010f500-9593-11eb-882c-a672e587f66b.png)
+### The logical diagram above provides a visual representation of the flow of the application itself and the different technologies implemented.
+
+![physical diagram - Copy](https://user-images.githubusercontent.com/37810476/113539930-c1dab880-9593-11eb-9f78-085174d3584a.png)
+### The physical diagram above demonstrates how the Client Tier, Web Application Tier, and External Resources connect with one another to better understand how the application will communicate.
 
 ## Challenges
 * A big challenge I came across during the development of the application included React, seeing that I am new to react and still have a lot to learn with this framework. 
