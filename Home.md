@@ -35,5 +35,11 @@ The HikingTrails Application uses Spring Boot for the back-end development and t
 The application is deployed to Heroku using a pipeline that auto deploys both applications to their cloud server when a new commit is pushed to the main branch on GitHub. Since Heroku provides a console for the host to view SL4J logger was implemented along with global exception handling to handle errors in API calls. 
 
 ## What New Technologies to Myself Were Implemented?
-Spring Boot, React, MongoDB, and Heroku were all-new technologies that were chosen to be implemented into the application. These technologies were chosen because I wanted to challenge myself by having to learn them on my own and develop a project myself with what I have taught myself. React was specifically chosen for the fact that is a popular technology used by many companies in today’s industry. Having prior experience in Spring made Spring Boot easier and faster to learn and develop the back along with implementing MongoDB as the chosen database. Deploying an application for the first time to Heroku was such a great time seeing as there were no issues encountered when deploying both applications and creating their pipelines. 
+Spring Boot, React, MongoDB, and Heroku were all-new technologies that were chosen to be implemented into the application. These technologies were chosen because I wanted to challenge myself by having to learn them on my own and develop a project myself with what I have taught myself. React was specifically chosen for the fact that is a popular technology used by many companies in today’s industry. Having prior experience in Spring made Spring Boot easier and faster to learn and develop the back-end along with implementing MongoDB as the chosen database. Deploying an application for the first time to Heroku was such a great experience seeing as there were no issues encountered when deploying both applications and creating their pipelines. 
 
+## Daigrams
+![]( https://user-images.githubusercontent.com/37810476/113535062-3c510b80-9587-11eb-9fa6-26e64563ded2.PNG)
+![]( https://user-images.githubusercontent.com/37810476/113535068-43781980-9587-11eb-98d1-09b868be401b.PNG)
+![]( https://user-images.githubusercontent.com/37810476/113535070-45da7380-9587-11eb-84ea-ec2f9bfc05fe.png)
+![]( https://user-images.githubusercontent.com/37810476/113535072-47a43700-9587-11eb-8e74-7b4d1c7c782a.png)
+![]( https://user-images.githubusercontent.com/37810476/113535080-496dfa80-9587-11eb-92b0-1369df92139e.png)
